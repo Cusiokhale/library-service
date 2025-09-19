@@ -13,7 +13,7 @@ const books: Book[] = [
         title: "1984",
         author: "George Orwell",
         genre: "Dystopian",
-        isBorrowed: false,
+        isBorrowed: true,
     },
     {
         id: "3",
