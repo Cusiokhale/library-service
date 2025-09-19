@@ -5,7 +5,6 @@ import { Book } from "src/models/bookModel";
 
 export const getAllBooks = (req: Request, res: Response): void => {
     try {
-
         let filtered_books: Book[] = [];
 
         const title = req.query.title as string;
@@ -42,8 +41,6 @@ export const getAllBooks = (req: Request, res: Response): void => {
         if (!title && !author && !genre) {
             filtered_books = books;
         }
-
-
 
         res.status(HTTP_STATUS.OK).json({
             message: "Books retrieved",
